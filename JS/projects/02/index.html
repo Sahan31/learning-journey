@@ -55,8 +55,56 @@
 
         </section>
 
+
+
+        
+<!-- Subscription & Payment Checker -->
+
+<section class="game-card">
+    <h1>Subscription & Payment Checker</h1>
+    <p class="subtitle">Choose your subscription and payment method</p>
+
+    <div class="subscription-form">
+
+        <div class="form-group">
+            <label for="checkBox">Subscribe</label>
+            <input type="checkbox" id="checkBox">
+        </div>
+
+        <div class="form-group">
+            <p class="form-title">Payment Method :</p>
+
+            <div class="radio-group">
+                <input type="radio" id="visa" name="payment" value="Visa">
+                <label for="visa">Visa</label>
+            </div>
+
+            <div class="radio-group">
+                <input type="radio" id="masterCard" name="payment" value="MasterCard">
+                <label for="masterCard">MasterCard</label>
+            </div>
+
+            <div class="radio-group">
+                <input type="radio" id="payPal" name="payment" value="PayPal">
+                <label for="payPal">PayPal</label>
+            </div>
+        </div>
+
+        <button id="submitButton" type="button">Submit</button>
+
+        <p id="subscriptionResult"></p>
+        <p id="paymentResult"></p>
+
+    </div>
+</section>
+
     </main>
 
     <script src="index.js"></script>
+
+
+
+
+    
 </body>
 </html>

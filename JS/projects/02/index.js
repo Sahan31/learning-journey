@@ -29,3 +29,34 @@ clickButton01.onclick = function () {
     let ranNumber = Math.floor(Math.random()*maximumValue) + minimumValue;
     resultNew.textContent = ranNumber;
 }
+
+
+
+// Subscription & Payment Checker 
+const submitButton = document.getElementById("submitButton");
+const checkBox = document.getElementById("checkBox");
+const subscriptionResult = document.getElementById("subscriptionResult");
+const paymentResult = document.getElementById("paymentResult");
+const visa = document.getElementById("visa");
+const masterCard = document.getElementById("masterCard");
+const payPal = document.getElementById("payPal");
+
+submitButton.onclick = function () {
+
+    if (checkBox.checked){
+        subscriptionResult.textContent = "You are subscribed!";
+    } else {
+        subscriptionResult.textContent = "You not are subscribed!";
+    }
+
+    if (visa.checked){
+        paymentResult.textContent = "You Choose Visa";
+    } else if (masterCard.checked){
+        paymentResult.textContent = "You Choose MaterCard";
+    } else if (payPal.checked){
+        paymentResult.textContent = "You Choose PayPal";
+    } else {
+        paymentResult.textContent = "Please select a payment method!";
+    }
+}
+

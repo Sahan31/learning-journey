@@ -11,7 +11,7 @@ body {
     min-height: 100vh;
     display: flex;
     justify-content: center;
-    align-items: center;
+    align-items: flex-start;
     padding: 40px 20px;
 }
 
@@ -21,9 +21,11 @@ body {
     display: flex;
     flex-direction: column;
     gap: 30px;
+    margin: 0 auto;
 }
 
 .game-card {
+    width: 100%;
     background-color: #ffffff;
     padding: 35px;
     border-radius: 18px;
@@ -125,11 +127,26 @@ body {
     padding-bottom: 40px;
 }
 
+/* New Content Cards */
+
+.content-card {
+    width: 100%;
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
 /* Responsive Design */
 
 @media (max-width: 576px) {
 
-    .game-card {
+    body {
+        padding: 25px 12px;
+    }
+
+    .game-card,
+    .content-card {
         padding: 25px 15px;
     }
 
@@ -161,5 +178,139 @@ body {
 
     #randomNumber {
         font-size: 40px;
+    }
+}
+
+
+
+
+
+
+
+
+/* Subscription & Payment Checker */
+
+.subscription-form {
+    max-width: 450px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+/* Form Groups */
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group > label {
+    display: inline-block;
+    font-size: 17px;
+    font-weight: bold;
+    color: #243b55;
+    margin-bottom: 12px;
+}
+
+.form-title {
+    font-size: 17px;
+    font-weight: bold;
+    color: #243b55;
+    margin-bottom: 15px;
+}
+
+/* Subscribe Checkbox */
+
+#checkBox {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+    cursor: pointer;
+    vertical-align: middle;
+    margin-left: 10px;
+}
+
+/* Payment Radio Buttons */
+
+.radio-group {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    background-color: #f1f5f9;
+    border: 2px solid #dbe4ee;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.radio-group:hover {
+    background-color: #e0eaff;
+    border-color: #2563eb;
+}
+
+.radio-group input {
+    width: 18px;
+    height: 18px;
+    accent-color: #2563eb;
+    cursor: pointer;
+}
+
+.radio-group label {
+    flex: 1;
+    font-size: 16px;
+    color: #243b55;
+    cursor: pointer;
+}
+
+/* Submit Button */
+
+#submitButton {
+    width: 100%;
+    border: none;
+    padding: 15px;
+    margin-top: 10px;
+    border-radius: 10px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#submitButton:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+/* Result Messages */
+
+#subscriptionResult,
+#paymentResult {
+    font-size: 16px;
+    font-weight: bold;
+    color: #243b55;
+    margin-top: 15px;
+    text-align: center;
+    overflow-wrap: anywhere;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .subscription-form {
+        width: 100%;
+    }
+
+    .radio-group {
+        padding: 12px;
+    }
+
+    .radio-group label {
+        font-size: 15px;
+    }
+
+    #submitButton {
+        padding: 13px;
     }
 }
