@@ -168,41 +168,224 @@
 
 
 // Employee Bonus Calculator
-const calculateBonus = document.getElementById("calculateBonus");
-const showEmployee = document.getElementById("showEmployee");
-const showSalary = document.getElementById("showSalary");
-const showExperience = document.getElementById("showExperience");
-const showBonus = document.getElementById("showBonus");
-const showTotal = document.getElementById("showTotal");
+// const calculateBonus = document.getElementById("calculateBonus");
+// const showEmployee = document.getElementById("showEmployee");
+// const showSalary = document.getElementById("showSalary");
+// const showExperience = document.getElementById("showExperience");
+// const showBonus = document.getElementById("showBonus");
+// const showTotal = document.getElementById("showTotal");
 
 
-calculateBonus.onclick = function () {
-    const employeeName = document.getElementById("employeeName").value;
-    const salary = Number(document.getElementById("salary").value);
-    const experience = Number(document.getElementById("experience").value);
+// calculateBonus.onclick = function () {
+//     const employeeName = document.getElementById("employeeName").value;
+//     const salary = Number(document.getElementById("salary").value);
+//     const experience = Number(document.getElementById("experience").value);
 
-    let bonusAmount = 0;
+//     let bonusAmount = 0;
     
-    showEmployee.textContent = employeeName;
-    showSalary.textContent = salary;
-    showExperience.textContent = experience;
+//     showEmployee.textContent = employeeName;
+//     showSalary.textContent = salary;
+//     showExperience.textContent = experience;
 
-    if (experience >= 5){
-        bonusAmount = (salary /100)*20;
-    } else if (experience === 4 || experience === 3){
-        bonusAmount = (salary /100)*10;
-    } else if (experience === 1 || experience === 2){
-        bonusAmount = (salary /100)*5;
-    } else {
-        bonusAmount = 0;
-    }
-    let totalSalary01 = salary + bonusAmount;
-    showTotal.textContent = totalSalary01;
+//     if (experience >= 5){
+//         bonusAmount = (salary /100)*20;
+//     } else if (experience === 4 || experience === 3){
+//         bonusAmount = (salary /100)*10;
+//     } else if (experience === 1 || experience === 2){
+//         bonusAmount = (salary /100)*5;
+//     } else {
+//         bonusAmount = 0;
+//     }
+//     let totalSalary01 = salary + bonusAmount;
+//     showTotal.textContent = totalSalary01;
 
-}
-
-
+// }
 
 
+
+
+
+
+// ---------------------------------------------------------
+// ternary operator 
+// let age = 21;
+// let message = age >= 18 ? "You are an adult" : "You are a minor";
+// console.log(message);
+
+// let time = 10;
+// let greeting = time < 12 ? "Good Morning" : "Good Afternoon";
+// console.log(greeting);
+
+// let isStudent = true ;
+// let result = isStudent ? "You are a student" : "You are not a student";
+// console.log(result);
+
+// let purchaseAmount = 125;
+// let discount = purchaseAmount > 100 ? 10 : 0 ;
+// console.log(`Your total is : ${purchaseAmount - (purchaseAmount /100) * discount}`) ;
+
+
+
+
+
+// -------------------------------------------------------
+// switch 
+// let day = 2;
+
+// switch(day){
+//     case 1:
+//         console.log("It is Monday");
+//         break;
+//     case 2:
+//         console.log("It is Tuesday");
+//         break;
+//     case 3:
+//         console.log("It is Wednesday");
+//         break;
+//     case 4:
+//         console.log("It is Thursday");
+//         break;
+//     case 5:
+//         console.log("It is Friday");
+//         break;
+//     case 6:
+//         console.log("It is Saturday");
+//         break;
+//     case 7:
+//         console.log("It is Sunday");
+//         break;
+//     default:
+//         console.log(`${day} is not a day`);
+// }
+
+
+// let testScore = 85;
+// let letterGrade;
+
+// switch(true){
+//     case testScore >= 90:
+//         letterGrade = "A";
+//         break;
+//     case testScore >= 80:
+//         letterGrade = "B";
+//         break;
+//     case testScore >= 70:
+//         letterGrade = "C";
+//         break;
+//     case testScore >= 60:
+//         letterGrade = "D";
+//         break;
+//     default:
+//         letterGrade = "F";
+// }
+// console.log(letterGrade);
+
+
+// let age = 19;
+// let message = age >= 18 ? "Eligible" : "Not Eligible" ;
+// console.log(message);
+
+
+// const checkbox = document.getElementById("checkbox");
+// const submit = document.getElementById("submit");
+// const result = document.getElementById("result");
+// submit.onclick = function () {
+//     if (checkbox.checked){
+//         result.textContent = "You are subscribed!";
+//     } else {
+//         result.textContent = "You are not subscribed!";
+//     }
+// }
+
+
+// Knowledge Test
+// let age = 30;
+// let price = age < 12 ? 300 : age < 60 ? 600 : 400 ;
+// console.log(price)
+
+
+// Electricity Status
+// let isPowerOn = false ;
+// let message = isPowerOn ? "Electricity is available" : "Power cut detected" ;
+// console.log(message);
+
+
+// Simple Calculator
+// let firstNumber = 20;
+// let secondNumber = 5;
+// let operator = "+";
+// let result ;
+
+// switch(operator){
+//         case "+":
+//             result = firstNumber + secondNumber
+//             break;
+//         case "-":
+//             result = firstNumber - secondNumber;
+//             break;
+
+//         case "*":
+//             result = firstNumber * secondNumber;
+//             break;
+
+//         case "/":
+//             result = firstNumber / secondNumber;
+//             break;
+
+//         default:
+//         result = "Invalid Operator";
+       
+// }
+// console.log(result)
+
+
+
+
+// Weather Status
+// let temperature = 20 ;
+// let message = temperature >= 30 ? "It's a Hot Day" : "It's a Normal Day";
+// console.log(message);
+
+
+// Day Type
+// let day = "Saturday";
+// switch(day){
+//     case "Saturday":
+//          console.log("Weekend");
+//          break;
+//     case "Sunday":
+//          console.log("Weekend");
+//          break;
+//     case "Monday":
+//             console.log("Weekday");
+//             break;
+//     case "Tuesday":
+//             console.log("Weekday");
+//             break;
+//     default :
+//             console.log("Invalid Day");
+//             break;
+// }
+
+
+
+// Simple Food Menu
+// let foodChoice = 4;
+// switch(foodChoice) {
+//     case 1 :
+//         console.log("Rice and Curry");
+//         break;
+//     case 2 :
+//         console.log("Fried Rice");
+//         break;
+//     case 3 :
+//         console.log("Kottu");
+//         break;
+//     case 4 :
+//         console.log("Noodles");
+//         break;
+//     default :
+//         console.log("Invalid Food Choice");
+// }
 
 
