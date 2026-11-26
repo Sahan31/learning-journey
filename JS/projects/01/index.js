@@ -67,3 +67,35 @@ salaryCal.onclick = function () {
 
 
 }
+
+
+
+
+// Student Marks Calculator 
+const allResult = document.getElementById("allResult");
+const showStudentName = document.getElementById("showStudentName");
+const showIct = document.getElementById("showIct");
+const showMaths = document.getElementById("showMaths");
+const showEnglish = document.getElementById("showEnglish");
+const showTotalMarks = document.getElementById("showTotalMarks");
+const showAverage = document.getElementById("showAverage");
+
+
+
+allResult.onclick = function () {
+    const studentName = document.getElementById("studentName").value;
+    const ict = Number(document.getElementById("ict").value) ;
+    const maths = Number(document.getElementById("maths").value);
+    const english = Number(document.getElementById("english").value);
+    const totalMarks = ict + maths + english ;
+    const averageMarks = totalMarks / 3;
+
+    showStudentName.textContent =`Student Name: ${studentName}`;
+    showIct.textContent = `ICT Marks: ${ict}`;
+    showMaths.textContent = `Maths Marks: ${maths}`;
+    showEnglish.textContent = `English Marks: ${english}`;
+    showTotalMarks.textContent = `Total Marks: ${totalMarks}`;
+    showAverage.textContent = `Average Marks: ${averageMarks}`;
+
+
+}

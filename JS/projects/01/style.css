@@ -316,3 +316,145 @@ h1 {
     }
 
 }
+
+
+
+
+
+
+/* --------------------------- */
+ /* Student Marks Calculator  */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.marks-container {
+    width: 100%;
+    max-width: 450px;
+    background: #ffffff;
+    padding: 35px;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+}
+
+.marks-container h1 {
+    font-size: 26px;
+    color: #1e293b;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #64748b;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+.input-group {
+    margin-bottom: 18px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+}
+
+#allResult {
+    width: 100%;
+    padding: 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 5px;
+}
+
+#allResult:hover {
+    background: #1d4ed8;
+}
+
+.result-container {
+    margin-top: 28px;
+    padding: 20px;
+    background: #f8fafc;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+}
+
+.result-container h2 {
+    font-size: 18px;
+    color: #1e293b;
+    margin-bottom: 18px;
+}
+
+.result-container p {
+    color: #475569;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.total-result {
+    margin-top: 18px;
+    padding: 15px;
+    background: #eff6ff;
+    border-radius: 8px;
+    border-left: 4px solid #2563eb;
+}
+
+.total-result p {
+    color: #1d4ed8;
+    font-weight: 700;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.total-result p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 480px) {
+    .marks-container {
+        padding: 24px 18px;
+    }
+
+    .marks-container h1 {
+        font-size: 22px;
+    }
+}
+

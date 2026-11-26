@@ -1,0 +1,165 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+.main-container {
+    width: 100%;
+    max-width: 850px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.game-card {
+    background-color: #ffffff;
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.game-card h1 {
+    color: #243b55;
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Dice Roller */
+
+.dice-results {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.dice-box {
+    width: 120px;
+    height: 130px;
+    background-color: #f1f5f9;
+    border: 2px solid #dbe4ee;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+}
+
+.dice-box span {
+    color: #64748b;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.dice-box label {
+    font-size: 38px;
+    font-weight: bold;
+    color: #243b55;
+}
+
+/* Lucky Number */
+
+.lucky-result {
+    width: 150px;
+    height: 150px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border-radius: 50%;
+    margin: 0 auto 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 8px 20px rgba(102, 126, 234, 0.3);
+}
+
+#randomNumber {
+    color: #ffffff;
+    font-size: 48px;
+    font-weight: bold;
+}
+
+/* Buttons */
+
+#rollButton,
+#generateNum {
+    border: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    background-color: #2563eb;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#rollButton:hover,
+#generateNum:hover {
+    background-color: #1d4ed8;
+    transform: translateY(-3px);
+}
+
+/* Lucky Card */
+
+.lucky-card {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 576px) {
+
+    .game-card {
+        padding: 25px 15px;
+    }
+
+    .game-card h1 {
+        font-size: 23px;
+    }
+
+    .dice-results {
+        gap: 10px;
+    }
+
+    .dice-box {
+        width: 95px;
+        height: 110px;
+    }
+
+    .dice-box label {
+        font-size: 30px;
+    }
+
+    .dice-box span {
+        font-size: 12px;
+    }
+
+    .lucky-result {
+        width: 125px;
+        height: 125px;
+    }
+
+    #randomNumber {
+        font-size: 40px;
+    }
+}

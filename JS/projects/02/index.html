@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Random Number Games</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="main-container">
+
+        <!-- Dice Roller -->
+        <section class="game-card">
+
+            <h1>Dice Roller</h1>
+            <p class="subtitle">Roll the dice and test your luck!</p>
+
+            <div class="dice-results">
+
+                <div class="dice-box">
+                    <span>Dice 01</span>
+                    <label id="label1"></label>
+                </div>
+
+                <div class="dice-box">
+                    <span>Dice 02</span>
+                    <label id="label2"></label>
+                </div>
+
+                <div class="dice-box">
+                    <span>Dice 03</span>
+                    <label id="label3"></label>
+                </div>
+
+            </div>
+
+            <button id="rollButton">Roll Dice</button>
+
+        </section>
+
+
+        <!-- Lucky Number Generator -->
+        <section class="game-card lucky-card">
+
+            <h1>Lucky Number Generator</h1>
+            <p class="subtitle">Generate your lucky number between 1 and 100!</p>
+
+            <div class="lucky-result">
+                <p id="randomNumber">?</p>
+            </div>
+
+            <button id="generateNum">Generate Number</button>
+
+        </section>
+
+    </main>
+
+    <script src="index.js"></script>
+</body>
+</html>

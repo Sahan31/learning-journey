@@ -44,3 +44,21 @@
 //     document.getElementById("result").textContent = `${area} cm`;
 // }
 
+
+
+// Math object ----------------------
+// let radius = 7 ;
+// const area = Math.PI * Math.pow(radius, 2);
+// const circumference = 2 * Math.PI * radius;
+// console.log(area);
+// console.log(circumference);
+
+
+
+// Random number generator ----------------
+const min = 50;
+const max = 100;
+let randomNum = Math.floor(Math.random()* (max - min)) + min;
+console.log(randomNum);
+
+
