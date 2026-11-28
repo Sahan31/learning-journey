@@ -389,3 +389,140 @@
 // }
 
 
+
+// Shipping Fee
+// let orderAmount = 6000;
+// let shippingFee = orderAmount > 5000 ? 0 : 350 ;
+// console.log(shippingFee);
+
+
+// Traffic Light
+// let trafficLight = "yellow";
+// switch (trafficLight) {
+//     case "red":
+//         console.log("stop");
+//         break;
+//     case "yellow": {
+//         console.log("wait");
+//         break;
+//     }
+//     case "green":
+//         console.log("go");
+//         break;
+//     default:
+//         console.log("Invalid Signal");
+//         break;
+// }
+
+
+
+// Battery Status 
+// let batteryLevel = 30 ;
+// let message = batteryLevel <= 20 ? "Low Battery" : "Battery OK";
+// console.log(message);
+
+
+// Delivery Status
+// let deliveryStatus = "delivered";
+// switch (deliveryStatus) {
+//     case "pending":
+//         console.log("Order is being prepared");
+//         break;
+//     case "shipped":
+//         console.log("Order is on the way");
+//         break;
+//     case "delivered":
+//         console.log("Order delivered");
+//         break;
+//     case "cancelled":
+//         console.log("Order cancelled");
+//         break;
+//     default:
+//         console.log("Unknown Status");
+//         break;
+// }
+
+
+
+// Parking Fee
+// let parkingHours = 4;
+// let price = parkingHours <= 3 ? 200 : 500 ;
+// console.log(price);
+
+
+// Restaurant Menu
+// let menuChoice = 3;
+// switch (menuChoice) {
+//     case 1:
+//         console.log("Burger - Rs. 800");
+//         break;
+//     case 2:
+//         console.log("Pizza - Rs. 1500");
+//         break;
+//     case 3:
+//         console.log("Pasta - Rs. 1000");
+//         break;
+//     case 4:
+//         console.log("Sandwich - Rs. 600");
+//         break;
+//     default:
+//         console.log("Invalid Menu Choice");
+//         break;
+// }
+
+
+
+
+// Salary Bonus Calculator
+// let salary = 80000;
+// let yearsOfService = 6;
+// let bonusPre = yearsOfService >= 5 ? 20 : 10 ;
+// let bonusAmount = ((salary/100)*bonusPre);
+// console.log(bonusAmount);
+
+
+// ATM Transaction
+// let transactionType = "deposit";
+// switch (transactionType) {
+//     case "withdraw":
+//         console.log("Withdraw money");
+//         break;
+//     case "deposit":
+//         console.log("Deposit money");
+//         break;
+//     case "balance":
+//         console.log("Check balance");
+//         break;
+//     case "transfer":
+//         console.log("Transfer money");
+//         break;
+//     default:
+//         console.log("Invalid Transaction");
+//         break;
+// }
+
+
+
+// Online Shopping Checkout
+// let cartTotal = 12000;
+// let isMember = true;
+// let deliveryType = "express";
+// let discount = cartTotal >= 10000 ? 10 : 0 ;
+// let message = isMember ? "Member" : "Regular Customer" ;
+// let deliveryFee = 0;
+// switch (deliveryType) {
+//     case "standard":
+//         deliveryFee = 300;
+//         break;
+//     case "express":
+//         deliveryFee = 700;
+//         break;
+//     case "pickup":
+//         deliveryFee = 0;
+//         break;   
+//     default:
+//         console.log("Invalid Delivery Type");
+//         break;
+// }
+// let total = cartTotal - ((cartTotal/100)*discount) + deliveryFee
+// console.log(total);
