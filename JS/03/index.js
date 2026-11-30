@@ -11,6 +11,8 @@
 // console.log(userName.startsWith(" "));
 // console.log(userName.endsWith (" "));
 
+
+
 // let phoneNumber = "123-456-7890";
 // phoneNumber = phoneNumber.replaceAll("-", "/");
 // console.log(phoneNumber);
@@ -127,6 +129,175 @@
 
 
 
-// logical operators -------------------------------- 
+// Exercises 
+// 1
+// let productPrice = window.prompt("Enter product price");
+// let productQuantity = window.prompt("Enter product quantity");
+// let productPrice01 = Number(productPrice);
+// let productQuantity01 = Number(productQuantity);
+// let subtotal = productPrice01 * productQuantity01;
+// let discount ;
+// if(subtotal >= 5000){
+//     discount = (subtotal/100) * 10;
+// } else {
+//     discount = 0;
+// }
+// let finalSubtotal = subtotal - discount;
+// console.log(`Total price is ${finalSubtotal}`)
+
+
+
+// 2
+// const basicSalary = Number(window.prompt("Enter your basic salary"));
+// const attendanceBonus = Number(window.prompt("Enter your attendance bonus"));
+// let companyBonus;
+// if (basicSalary >= 50000) {
+//     companyBonus = 5000;
+// } else {
+//     companyBonus = 2000;
+// }
+// const finalSalary = basicSalary + attendanceBonus + companyBonus;
+// console.log(`Final Salary: Rs. ${finalSalary}`);
+
+
+
+// 3
+// const age = Number(window.prompt("Enter your age"));
+// console.log(`Your age is : ${age}`);
+
+
+// 4
+// const price = Number(window.prompt("Price"));
+// const quantity = Number(window.prompt("quantity"));
+// const total = price * quantity;
+// console.log(`Total price: ${total}`);
+
+
+// 5
+// const age = Number(window.prompt("Age"));
+// let ticketPrice = 0 ;
+// if(age < 12){
+//     ticketPrice = 300;
+// }else if (age >= 12 && age <= 59){
+//     ticketPrice = 600;
+// } else {
+//     ticketPrice = 400;
+// }
+// console.log(`Total Price: RS. ${ticketPrice}`);
+
+
+
+// 6
+// const amount = 3000; 
+// let delivery ;
+// if(amount >= 5000){
+//     delivery = 0;
+// } else {
+//     delivery = 350;
+// }
+// let finalAmount = amount + delivery;
+// console.log(`Order Amount: ${amount}`);
+// console.log(`Delivery Fee: ${delivery}`);
+// console.log(`Final Amount: ${finalAmount}`);
+
+
+
+// 7
+// const username = "admin";
+// const password = "123";
+// let message = "";
+// if (username === "admin" && password === "1234"){
+//     message = "Login Successful";
+// }else {
+//     message = "Invalid Username or Password";
+// }
+// console.log(message);
+
+
+// 8
+// const paymentMethod = "cash";
+// let message = "";
+// switch (paymentMethod) {
+//     case "card":
+//         message = "Paying with Credit/Debit Card";
+//         break;
+//     case "cash":
+//         message = "Cash on Delivery";
+//         break;
+//     case "bank":
+//         message = "Bank Transfer";
+//         break;
+//     default:
+//         message = "Invalid Payment Method";
+//         break;
+// }
+// console.log(message);
+
+
+
+// 9
+// const userName = "  SaHaN  ";
+// console.log(userName.trim().toUpperCase());
+
+
+// 10
+// const email = "  Sahan@GMAIL.COM  ";
+// console.log(email.trim().toLowerCase());
+
+
+// 11
+// const fullName = "  Sahan Rashmika Weerasinghe  ";
+// console.log(fullName.trim().slice(0, 5).toUpperCase());
+
+
+// 12 
+// const email = "  Sahan.Weerasinghe@GMAIL.COM  ";
+// console.log(email.trim().slice(0, email.trim().indexOf("@")).toLowerCase());
+
+
+// 13
+// const review = "This product is very good";
+// console.log(review.length);
+
+
+// 14 
+// const customerName = "Kasun";
+// console.log(customerName.charAt(0));
+
+
+// 15
+// const password = "Sahan123";
+// let message = "";
+// if (password.length >= 8){
+//     message = "Strong Enough";
+// } else {
+//     message = "Too Short"; 
+// }
+// console.log(message);
+
+
+
+// 16
+// const salary = 60000;
+// const performance = "good";
+// let bonus ;
+// switch (performance) {
+//     case "excellent":
+//         bonus = (salary/100)*20;
+//         break;
+//     case "good":
+//         bonus = (salary/100)*10;
+//         break;
+//     case "average":
+//         bonus = (salary/100)*5;
+//         break;
+//     default:
+//         bonus = 0;
+//         break;
+// }
+// let finalSalary = salary + bonus ;
+// console.log(`Basic Salary: Rs. ${salary}`);
+// console.log(`Bonus Amount: Rs. ${bonus}`);
+// console.log(`Final Salary: Rs. ${finalSalary}`);
 
 
