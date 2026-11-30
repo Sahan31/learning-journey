@@ -64,3 +64,69 @@
 // console.log(userName);
 
 
+// Practice Questions ---
+// let userName = "  Sahan  ";
+// let removeSpace = userName.trim();
+// let upperCase = removeSpace.toUpperCase();
+// console.log(removeSpace);
+// console.log(upperCase);
+
+// let userName = "SAHAN";
+// let lowerCase = userName.toLowerCase();
+// console.log(lowerCase);
+
+// let fullName = "Sahan";
+// let getFirst = fullName.charAt(0);
+// console.log(getFirst);
+
+// let fullName = "Sahan";
+// let lastLetter = fullName.charAt(fullName.length - 1);
+// console.log(lastLetter);
+
+// let message = "Hello World";
+// let length = message.length;
+// console.log(length);
+
+// let fullName = "Sahan Rashmika";
+// let firstName = fullName.slice(0, 5);
+// console.log(firstName);
+
+// let fullName = "Sahan Rashmika";
+// let lastName = fullName.slice(6)
+// console.log(lastName);
+
+// let email = "sahan@gmail.com";
+// let userName = email.indexOf("@");
+// console.log(userName);
+
+
+// let email = "sahan@gmail.com";
+// let userName = email.slice(0, email.indexOf("@"))
+// console.log(userName);
+
+
+
+// let userName = "  sahan  ";
+// console.log(userName.trim().toUpperCase());
+
+// let userName = "Rashmika";
+// console.log(userName.charAt(0));
+
+// let fullName = "Sahan Rashmika";
+// console.log(fullName.length);
+
+// let fullName = "Sahan Rashmika";
+// console.log(fullName.slice(6));
+
+
+// let email = "sahan@gmail.com";
+// console.log(email.slice(0, email.indexOf("@")));
+
+
+
+
+
+
+// logical operators -------------------------------- 
+
+
