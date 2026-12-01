@@ -13,6 +13,8 @@
 
 
 
+
+
 // let phoneNumber = "123-456-7890";
 // phoneNumber = phoneNumber.replaceAll("-", "/");
 // console.log(phoneNumber);
@@ -299,5 +301,49 @@
 // console.log(`Basic Salary: Rs. ${salary}`);
 // console.log(`Bonus Amount: Rs. ${bonus}`);
 // console.log(`Final Salary: Rs. ${finalSalary}`);
+
+
+
+// 17
+// const orderAmount = 12000;
+// const customerType = "premium";
+// let discount = 0;
+// switch (customerType) {
+//     case "premium":
+//         discount = (orderAmount/100)*20;
+//         break;
+//     case "regular":
+//         discount = (orderAmount/100)*10;
+//         break;
+//     case "guest":
+//         discount = 0;
+//         break;
+//     default:
+//         break;
+// }
+// const finalAmount = orderAmount - discount;
+// console.log(`Order Amount: Rs. ${orderAmount}`);
+// console.log(`Discount Amount: Rs. ${discount}`);
+// console.log(`Final Amount: Rs. ${finalAmount}`);
+
+
+
+// 18
+// const username = "Sahan";
+// const email = "sahan@gmail.com";
+// const password = "Sahan123";
+// const confirmPassword = "Sahan123";
+// const termsAccepted = true;
+// let message = " ";
+
+// if (username.trim().length > 0 && email.includes("@") && password.length >= 8 && password === confirmPassword && termsAccepted){
+//     message = "Registration Successful!";
+// }else {
+//     message = "Please check your details!";
+// }
+// console.log(message);
+
+
+
 
 
