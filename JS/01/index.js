@@ -196,38 +196,124 @@
 // console.log(finalPrice); // 62985.6
 
 // real world project 
-// 1
-const userName = "Sahan Rashmika";
-const monthlyIncome = 85000;
-const rent = 25000;
-const food = 18000;
-const transport = 7500;
-const internet = 4500;
-const totalExpenses = rent + food + transport + internet;
-const remainingBalance = monthlyIncome - totalExpenses;
-const expensePrecentage = Math.round((totalExpenses / monthlyIncome)*100);
-const dailyAverage = Math.round(totalExpenses / 30);
-console.log(`totalExpenses : ${totalExpenses}, remainingBalance ${remainingBalance}, expensePrecentage: ${expensePrecentage}%, dailyAverage: ${dailyAverage}` )
+// // 1
+// const userName = "Sahan Rashmika";
+// const monthlyIncome = 85000;
+// const rent = 25000;
+// const food = 18000;
+// const transport = 7500;
+// const internet = 4500;
+// const totalExpenses = rent + food + transport + internet;
+// const remainingBalance = monthlyIncome - totalExpenses;
+// const expensePrecentage = Math.round((totalExpenses / monthlyIncome)*100);
+// const dailyAverage = Math.round(totalExpenses / 30);
+// console.log(`totalExpenses : ${totalExpenses}, remainingBalance ${remainingBalance}, expensePrecentage: ${expensePrecentage}%, dailyAverage: ${dailyAverage}` )
 
-// 2
-const clientName = "Nimal Perera";
-const totalHoursWorked = 47;
-const hourlyRate = 2500;
-const advancePaid = 30000;
-const tax = 0.05;
-const hoursPerDay = 8;
-const grossProjectValue = hourlyRate * totalHoursWorked;
-const taxAmount = grossProjectValue * tax;
-const netProjectEarning = grossProjectValue - taxAmount;
-const clientBalance = netProjectEarning - advancePaid;
-const fullDays = Math.floor(totalHoursWorked / hoursPerDay);
-const extraHours = totalHoursWorked % hoursPerDay;
-console.log(grossProjectValue);
-console.log(taxAmount);
-console.log(netProjectEarning);
-console.log(advancePaid);
-console.log(clientBalance);
-console.log(`${fullDays}, ${extraHours}`);
+// // 2
+// const clientName = "Nimal Perera";
+// const totalHoursWorked = 47;
+// const hourlyRate = 2500;
+// const advancePaid = 30000;
+// const tax = 0.05;
+// const hoursPerDay = 8;
+// const grossProjectValue = hourlyRate * totalHoursWorked;
+// const taxAmount = grossProjectValue * tax;
+// const netProjectEarning = grossProjectValue - taxAmount;
+// const clientBalance = netProjectEarning - advancePaid;
+// const fullDays = Math.floor(totalHoursWorked / hoursPerDay);
+// const extraHours = totalHoursWorked % hoursPerDay;
+// console.log(grossProjectValue);
+// console.log(taxAmount);
+// console.log(netProjectEarning);
+// console.log(advancePaid);
+// console.log(clientBalance);
+// console.log(`${fullDays}, ${extraHours}`);
+
+
+
+// recall -------------------------------------
+
+const laptopPrice = 185000;
+const mousePrice = 4500;
+const keyboardPrice = 12000;
+const total = laptopPrice + mousePrice + keyboardPrice;
+const discount = (total / 100) * 10;
+const deliveryFee = 1200;
+const finalTotal = total - discount + deliveryFee;
+console.log(finalTotal);
+
+let bonus = "4500";
+const basicSalary = 32500;
+bonus = Number(bonus);
+const totalSalary = basicSalary + bonus;
+console.log(totalSalary);
+
+const allPost = 143; 
+const perPage = 15;
+const totalPage = Math.ceil(allPost / perPage);
+const lastPage = allPost % perPage;
+console.log(totalPage);
+console.log(lastPage);
+
+const user = {
+    name: "unlimited",
+    email: "sahan@gmail.com",
+    plan: "free"
+};
+user.plan = "pro"
+user.isVerified = true;
+delete user.email;
+console.log(user);
+
+const deposit = 120000;
+const interet = 11;
+const interestPrice = (deposit /100) * 11;
+const year1 = deposit + interestPrice;
+const year2 = year1 + interestPrice;
+const year3 = year2 + interestPrice;
+const year4 = year3 + interestPrice;
+console.log(year4);
+
+
+const unit = 235;
+const first100 = 100 * 20;
+const totalUnitPrice = first100 + ((180 - 100)*35) + ((unit - 180)*50);
+console.log(totalUnitPrice);
+
+const projectFull = 95000;
+const advance = (projectFull/100)*30;
+const remain = projectFull - advance;
+const perwarika = remain / 4;
+console.log(perwarika);
+
+const value01 = undefined;
+const value02 = null;
+const value03 = Number.isNaN("hello" * 10);
+console.log(value01);
+console.log(value02);
+console.log(value03);
+
+const shop = {
+   shopName: "tech hub",
+   owner : {
+    name : "piyal",
+    phone : "0705080942"
+
+   } 
+}
+console.log(`${shop.shopName} is owned by ${shop.owner.name}`)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
