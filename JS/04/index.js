@@ -1,3 +1,4 @@
+// day 3 
 // recall  ------------------------
 // const customerDetails = {
 //     earning : 85000,
@@ -20,12 +21,47 @@
 
 
 
-const newname = "";
-const unreadMessage = 0;
-const online = true;
-const userName = newname !== "" ? newname : "Guest User";
-const unreadMessageShow = unreadMessage > 0 ? `You have ${unreadMessage} new messages` : "All caught up!";
-const Status = online ? "Online" : "Offline";
-console.log(userName);
-console.log(unreadMessageShow);
-console.log(Status);
+// const newname = "";
+// const unreadMessage = 0;
+// const online = true;
+// const userName = newname !== "" ? newname : "Guest User";
+// const unreadMessageShow = unreadMessage > 0 ? `You have ${unreadMessage} new messages` : "All caught up!";
+// const Status = online ? "Online" : "Offline";
+// console.log(userName);
+// console.log(unreadMessageShow);
+// console.log(Status);
+
+
+// const orderStatus = "pending";
+// let message;
+// switch (orderStatus) {
+//     case "pending":
+//     case "processing":  
+//     message = "Your order is being prepared.";
+//         break;
+
+//     case "shipped":
+//     case "in_transit":  
+//     message = "Your package is on the way!";
+//     break;
+
+//     case "delivered":
+//     message = "Order delivered. Enjoy!";
+//     break;
+
+//     case "cancelled":
+//     message = "Order was cancelled and refunded.";
+//     break;
+
+//     default:
+//     message = "Unknown order status. Contact support.";
+//         break;
+// }
+// console.log(message);
+
+
+
+
+
+
+

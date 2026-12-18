@@ -91,3 +91,94 @@
 //     default:
 //         break;
 // }
+
+
+
+
+// Online Store Checkout & Delivery Engine -------------------------
+const customer = {
+    customerName : "",
+    vip : false,
+    location : "outstation",
+    cart : {
+        item1 : {
+            name : "Gaming Mouse",
+            price : 8500,
+            qty : 2
+        },
+        item2 : {
+            name : "Mechanical Keyboard",
+            price : 15000,
+            qty : 1
+        }
+    },
+    promoCode : "SAVE20",
+    paymentMethod : "koko"
+};
+let item1 = customer.cart.item1;
+let item2 = customer.cart.item2;
+const customerBadge = customer.customerName ? customer.customerName : "Guest Shopper";
+const customerStatus = customer.vip ? "VIP Member" : "Standard Member";
+const subtotal = (item1.price * item1.qty) + (item2.price * item2.qty);
+let discount;
+let delivery;
+switch (customer.promoCode) {
+    case "SAVE10":
+        discount = (subtotal / 100) *10;
+        break;
+    case "SAVE20":
+        discount = (subtotal / 100) *20;
+        if (discount > 5000){
+            discount = 5000
+        }
+        break;
+    case "FLAT1000":
+        discount = 1000;
+        break;
+    default:
+        discount = 0
+        break;
+};
+if (subtotal >= 25000){
+    delivery = 0;
+} else {
+    switch (customer.location) {
+        case "colombo":
+            delivery = 350;
+            break;
+        case "suburb":
+            delivery = 500;
+            break;
+        case "outstation":
+            delivery = 850;
+            break;
+    
+        default:
+            break;
+    }
+}
+const finalTotal = subtotal - discount + delivery;
+let kokoOneMonth;
+let message;
+if (customer.paymentMethod === "cod" && finalTotal > 20000){
+    message = "Order Blocked: COD not available for orders over Rs. 20,000."
+} else if (customer.paymentMethod === "koko"){
+    kokoOneMonth = finalTotal / 3;
+    message = `Approved: 3 installments of Rs.${Math.round(kokoOneMonth)}`;
+} else if (customer.paymentMethod === "card"){
+    message = "Approved: Ready to charge card.";
+} else {
+    message = "Error: Invalid payment method.";
+}
+console.log(`Customer Name : ${customerBadge}`);
+console.log(`Customer Status : ${customerStatus}`);
+console.log(`Subtotal : Rs.${subtotal}`);
+console.log(`Discount : ${discount}`);
+console.log(`Delivery : ${delivery}`);
+console.log(`Final Total : Rs.${finalTotal}`);
+console.log(`Payement Status : ${customer.paymentMethod}`);
+console.log(`Installment Message : ${message}`);
+
+
+
+
